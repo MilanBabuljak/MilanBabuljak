@@ -2,7 +2,6 @@
 # Hi, I'm Milan
 <[https://hiimmilan.dev](https://hiimmilan.dev)>
 - 3rd year Bc. student @ VUT FIT
-- Teacher @ SPŠ IT KNM
 - Game/Web/Embedded/XR Developer
 
 ## Current projects
